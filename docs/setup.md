@@ -1,3 +1,5 @@
+中文 · [English](../en/docs/setup.md)
+
 # 接入与排查
 
 ## Codex

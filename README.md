@@ -1,3 +1,5 @@
+中文 · [English](README.en.md)
+
 # 跨 AI 的个人记忆库｜Obsidian + Markdown 模板
 
 换一个 AI，就要重新解释自己的背景、工作偏好和以前的项目？这套模板把个人说明、项目别名和详情放在一个本地 Markdown 文件夹里。Codex 和 WorkBuddy 可以在需要时查同一份资料，你只需在 Obsidian 或任意文本编辑器里维护一份。
