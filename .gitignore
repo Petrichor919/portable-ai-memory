@@ -1,0 +1,5 @@
+.obsidian/
+archive/
+.env
+.env.*
+*.bak
