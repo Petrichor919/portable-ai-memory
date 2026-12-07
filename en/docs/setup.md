@@ -1,6 +1,8 @@
-[中文接入指南](../../docs/setup.md) · [English README](../../README.en.md)
+[中文接入指南](../../docs/setup.md) · [English README](../../README.md)
 
 # Setup and troubleshooting
+
+Use the working directory or custom instructions supported by your AI tool to point it at this Markdown library. The two examples below show how to do that with Codex and WorkBuddy.
 
 ## Codex
 

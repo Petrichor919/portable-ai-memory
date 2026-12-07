@@ -1,52 +1,40 @@
-中文 · [English](README.en.md)
+English · [中文](README.zh-CN.md)
 
-# 跨 AI 的个人记忆库｜Obsidian + Markdown 模板
+# Portable AI Memory with Obsidian and Markdown
 
-换一个 AI，就要重新解释自己的背景、工作偏好和以前的项目？这套模板把个人说明、项目别名和详情放在一个本地 Markdown 文件夹里。Codex 和 WorkBuddy 可以在需要时查同一份资料，你只需在 Obsidian 或任意文本编辑器里维护一份。
+Tired of explaining your background, preferences, and past projects every time you switch AI tools? Keep that context in one local Markdown folder that any AI tool with access to the files can consult on demand. Edit it in Obsidian or any text editor.
 
-适合正在找「Obsidian AI 知识库」「Codex 长期记忆」或「跨 AI 记忆迁移」方案的人。复制模板并填入自己的背景和一两个项目后，就能用自然问法测试。
+## Quick start
 
-## 使用范围与实测
+1. Download or clone this repository. Open [the English example folder](en/examples/) as an Obsidian vault, or browse it in a text editor.
+2. Select that same folder as the working directory for a new task in an AI tool with local file access, such as Codex or WorkBuddy. See [setup and troubleshooting](en/docs/setup.md).
+3. Ask one of the questions below without supplying a file path. Ask which files the agent actually read.
 
-- Codex 和 WorkBuddy 需要能读取记忆库所在的目录。若工作目录不同，按接入指南配置入口并验证路径。
-- 网页 AI 可以上传需要的文件。修改本地笔记后，需要替换网页项目里对应的副本。
-- 我在自己的库里用 Codex 和 WorkBuddy 测过项目别名定位，也确认过 WorkBuddy 能读取更新后的个人说明。下方的「枝图」和「会后清单」是可复现的虚构示例。
-- Wiki 示例展示如何把跨项目分析写回主题页，并链接到项目笔记。整理和更新由你发起。
-
-## 快速开始
-
-1. 下载并解压仓库，把 `examples/` 作为一个文件夹在 Obsidian 中打开。
-2. 在 Codex 或 WorkBuddy 中，把 **同一个 `examples/` 文件夹本身**选为新任务的工作目录。工具接入和排查见[接入指南](docs/setup.md)。
-3. 直接问下面的问题。第一次测试先省略文件路径，方便判断入口是否自动生效。
-
-| 问法 | 预期表现 |
+| Test prompt | Expected result |
 | --- | --- |
-| 以前那个对话导图助手是做什么的？ | 找到虚构产品「枝图」，并引用 `projects/branch-map.md`。 |
-| 之前那个助手是做什么的？ | 「助手」对应两个产品，先问是导图助手还是会议助手。 |
-| 讲一个工具操作前，我希望你先做什么？ | 从 `profile.md` 找到「先用一句话说明预期结果」。 |
-| 把上一条示例偏好改成「先说明如何撤回」，然后开一个新任务重新问。 | 回答采用新版，并指出实际读取的文件。用另一个 AI 再试一次，可以验证跨工具复用。 |
+| What did the conversational mind map tool do? | Identify Branch Map and cite its project note. |
+| What did the old assistant do? | Ask whether you mean the mind map or meeting assistant. |
+| How should you introduce a tool walkthrough? | Read the example profile and state the expected result first. |
+| After editing the example profile, ask the same walkthrough question in a new task. | Use the revised preference and cite the profile. Repeat with a different agent to check portability. |
 
-## 换成自己的资料
+## Make it yours
 
-复制 `template/` 到一个新文件夹。把最常重复解释的个人背景写进 `profile.md`，再登记一两个项目。项目索引保留你平时会说的简称，详情页写职责、决定、原因和出处。缺少信息时保留待确认标记。
+Copy [the English template folder](en/template/) and start with a short profile and one or two past projects. Index projects by the names you naturally use, and write down their context, decisions, and sources. Use the inbox for changes that need confirmation.
 
-问个人偏好时读个人说明。提到过去的产品时先查索引，再读命中的详情。这样可以控制无关资料进入上下文的数量。用户明确要求长期保留的信息直接更新原条目，AI 推测出的偏好暂存在收件箱。普通聊天结束无需写总结。
+For an active project, add a handoff note when you need to resume work across chats. For recurring questions that span projects, write a topic page that links to its source notes. Try the [example Wiki topic](en/examples/wiki/confirmation.md) by asking when an AI workflow should pause for confirmation.
 
-## 接下来什么时候扩建
+## Tool compatibility
 
-- 需要跨会话接着做正在进行的工作时，为真实项目加一份交接页，把当前状态、阻塞和下一步放在顶部。
-- 经常围绕一个主题收集外部资料时，保留原文来源，再把新内容补到已有 Wiki 页。
-- 反复比较几个项目里的同一问题时，写一页方法笔记，连回案例及其适用条件。
+This template uses plain Markdown. For any AI tool that can read local files, use its instruction mechanism to point it to the memory folder. For web-only tools with file uploads, attach the relevant notes. Codex and WorkBuddy are the tested examples documented here.
 
-公开分享时，建议从干净模板重新建库。示例中的人物、产品和内容均为虚构。个人资料、公司内部信息和旧聊天适合留在自己控制的库里。
+## Scope and validation
 
-## 试一次跨项目分析
+Codex and WorkBuddy need access to the selected local folder. With a web-only AI, attach the relevant files and replace uploaded copies when your local notes change. The Wiki is a workflow you initiate.
 
-用示例库问「什么时候需要用户先确认？请分别说说导图和待办的情况」。可以对照[示例主题页](examples/wiki/confirmation.md)，检查答案能否解释不同场景的处理方式，并指回项目笔记。整理自己的知识时，也可以从两个具体案例开始。
-## 设计参考
+The author tested project alias lookup with Codex and WorkBuddy in a personal vault and verified that WorkBuddy read an updated preference. The examples in this repository are fictional and designed for readers to reproduce.
 
-Wiki 示例受 [Andrej Karpathy 的 LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) 启发：把跨资料分析整理成持续更新的 Markdown 主题页，并链接回依据。本仓库先演示如何跨 AI 复用个人背景和项目记忆，再用两个项目演示怎样提炼一篇主题页。
+The Wiki example takes inspiration from [Andrej Karpathy's LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
 
-## 许可证
+## License
 
-本模板、示例和文档采用 [MIT 许可证](LICENSE)。
+The template, examples, and documentation are available under the [MIT License](LICENSE).
